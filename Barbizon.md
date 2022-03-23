@@ -7,7 +7,7 @@ By providing a folder containing either metagenome assembled genomes (MAGs) or t
 ### Easy installation:
 
 ```
-git clone git@github.com:pavia27/Barbizon.git 
+git clone https://github.com/pavia27/Barbizon.git
 cd Barbizon
 bash setup.sh
 source activate barbizon
