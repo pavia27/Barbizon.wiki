@@ -1,4 +1,3 @@
-# Barbizon
 ### Extracts genomic sequence composition and build a genetic landscape of genetic information
 
 By providing a folder containing either metagenome assembled genomes (MAGs) or the contigs generated from an assembly this program will output a file in TSV format summarizing GC%, tetranucelotide frequency, codon frequency, depth (optional), and the taxanomic group (optional) matched to each contig.
@@ -8,10 +7,10 @@ By providing a folder containing either metagenome assembled genomes (MAGs) or t
 ### Easy installation:
 
 ```
-git clone (need URL) 
-cd binarena
+git clone git@github.com:pavia27/Barbizon.git 
+cd Barbizon
 bash setup.sh
-source activate binarena
+source activate barbizon
 ```
 
 *Do not worry about the dependencies after conda installation. Just enter source deactivate when finished using the program.
@@ -34,7 +33,8 @@ For quick usage to generate a tsv of GC%, tetranucleotide identity, and codon us
 To include depth information :
 
 ```
-./barbizon.py -b MAGS/ -o test_MAG_set --bam aln-SJ75.bam.sorted
+./barbizon.py -b MAGS/ -o test_MAG_set --bam optional.bam.sorted
+./barbizon.py -b MAGS/ -o test_MAG_set --bam optional_1.bam.sorted,optional_2.bam.sorted,optional_3.bam.sorted
 ```
 To include taxonomic information :
 
