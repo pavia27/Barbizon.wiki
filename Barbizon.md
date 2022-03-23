@@ -36,13 +36,15 @@ To include depth information :
 ./barbizon.py -b MAGS/ -o test_MAG_set --bam optional.bam.sorted
 ./barbizon.py -b MAGS/ -o test_MAG_set --bam optional_1.bam.sorted,optional_2.bam.sorted,optional_3.bam.sorted
 ```
+
 To include taxonomic information :
+Please provide a reference protein dataset for use by CAT. Below are commands for downloading the database, but if you would like to use your own please follow the commands below:
+```
+wget tbb.bio.uu.nl/bastiaan/CAT_prepare/CAT_prepare_20210107.tar.gz
+tar -xvzf CAT_prepare_20210107.tar.gz
+```
+Move CAT_prepare_20210107 directory to the Barbizon directory 
 
 ```
-./barbizon.py -b example_MAGS/ -o test_MAG_set --bam aln-SJ75.bam.sorted -t 10 -c TRUE
+./barbizon.py -b example_MAGS/ -o test_MAG_set --bam optional.bam.sorted -t 10 -c TRUE
 ```
-
-
- If choosing to include taxonomic information on contigs, please provide a reference protein dataset for use by CAT. We have provided commands for dowloading the CAT database, but if you would like to use your own please follow the commands below:
-
-NEED TO FIGURE THIS OUT!
